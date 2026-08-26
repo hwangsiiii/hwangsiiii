@@ -1,44 +1,57 @@
-# hwangsiiiii
-AI Engineer Portfolio
-
 # 👋 Hi, I'm Sehui!
 
-I'm an aspiring AI Engineer passionate about Computer Vision and Deep Learning.
+Aspiring AI Engineer with hands-on experience in data analysis,
+Computer Vision, and Deep Learning.
+
+Currently expanding my skills in NLP and LLM.
+
+## 🔗 Portfolio
+
+**AI Engineer Portfolio**  
+👉 포트폴리오 사이트 주소
 
 ---
 
 ## 👩‍💻 About Me
 
 - 🎯 Aspiring AI Engineer
-- 🩺 Interested in Medical AI
-- 🌱 Currently learning AI, Computer Vision, and Deep Learning
-- 🚀 Building AI projects and continuously improving my skills
+- 🩺 9 years of experience in the medical device industry
+- 🔍 Interested in data-driven problem solving
+- 🤖 Currently learning NLP & LLM
+- 🚀 Building AI projects and continuously expanding my skills
 
 ---
 
-## 📚 Currently Learning
+## 🛠 Tech & Learning
 
-- Python
-- PyTorch
-- OpenCV
-- Computer Vision
-- Machine Learning
-- Deep Learning
-- CNN
-- Object Detection
-- Semantic Segmentation
-- Generative AI
-- Git & GitHub
+**Data & ML**
+- Python · Pandas · NumPy · SQL
+- scikit-learn · XGBoost
+
+**Deep Learning & Computer Vision**
+- PyTorch · OpenCV
+- CNN · Object Detection · Semantic Segmentation
+
+**Currently Learning**
+- NLP · LLM · RAG · AI Agent
+
+**Tools**
+- Git · GitHub · Google Colab · VS Code
 
 ---
 
-## 🎯 Goal
+## 🚀 Featured Project
 
-To become an AI Engineer specializing in Computer Vision and Medical AI.
+### Oral Medication Object Detection
+
+- Data EDA & COCO Annotation validation
+- Class imbalance and Bounding Box analysis
+- Additional training data collection & quality review
+- Copy-Paste generated data visual inspection
 
 ---
 
 ## 📫 Contact
-> "Always learning, always building."
-> 
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hwangsiiiii@gmail.com)
+
+- **Portfolio:** 
+- **LinkedIn:** 
