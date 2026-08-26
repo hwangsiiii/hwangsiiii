@@ -7,8 +7,7 @@ Currently expanding my skills in NLP and LLM.
 
 ## 🔗 Portfolio
 
-**AI Engineer Portfolio**  
-👉 포트폴리오 사이트 주소
+[AI Engineer Portfolio](https://hwang-sehee-ai-portfolio.hwangsiiii.chatgpt.site)
 
 ---
 
