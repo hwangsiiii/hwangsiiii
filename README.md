@@ -52,4 +52,9 @@ Currently expanding my skills in NLP and LLM.
 
 ## 📫 Contact
 
-[Email](mailto:hwangsiiii@gmail.com) · [LinkedIn](https://www.linkedin.com/in/세희-황-18b075422/)
+<a href="mailto:hwangsiiii@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-informational?style=flat-square&logo=gmail">
+</a>
+<a href="네 LinkedIn 주소">
+  <img src="https://img.shields.io/badge/LinkedIn-Profile-informational?style=flat-square&logo=linkedin">
+</a>
