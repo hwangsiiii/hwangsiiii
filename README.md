@@ -41,7 +41,7 @@ Currently expanding my skills in NLP and LLM.
 
 ## 🚀 Featured Project
 
-### Oral Medication Object Detection
+### Medication Object Detection
 
 - Data EDA & COCO Annotation validation
 - Class imbalance and Bounding Box analysis
@@ -52,4 +52,4 @@ Currently expanding my skills in NLP and LLM.
 
 ## 📫 Contact
 
-[Email](mailto:hwangsiiii@gmail.com) · [LinkedIn](www.linkedin.com/in/세희-황-18b075422) 
+[Email](mailto:hwangsiiii@gmail.com) · [LinkedIn](https://www.linkedin.com/in/세희-황-18b075422/)
